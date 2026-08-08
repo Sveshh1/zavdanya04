@@ -63,17 +63,50 @@ body {
     font-size: 20px;
 }
 
+
+/* ЗЕЛЕНИЙ БЛОК ЗАВДАННЯ */
+
 .task-number {
-    display: inline-block;
-    margin-top: 25px;
-    padding: 9px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+
+    margin: 25px auto 10px;
+
+    padding: 11px 28px;
+
     border-radius: 30px;
+
     background: #019160;
     color: white;
-    font-size: 14px;
+
+    text-align: center;
+
+    line-height: 1.2;
+}
+
+.task-number div {
+    font-size: 16px;
     font-weight: bold;
     letter-spacing: 1px;
 }
+
+.task-number span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 14px;
+    font-weight: normal;
+
+    line-height: 1.2;
+}
+
+
+/* КОНТЕНТ */
 
 .content {
     padding: 10px 70px 55px;
@@ -96,6 +129,9 @@ p {
     font-size: 17px;
 }
 
+
+/* ВСТУП */
+
 .task-intro {
     background: #f1f8f5;
     border-left: 5px solid #019160;
@@ -108,11 +144,17 @@ p {
     margin-top: 0;
 }
 
+
+/* ЗАГОЛОВОК */
+
 .section-title {
     border-bottom: 2px solid #019160;
     padding-bottom: 10px;
     margin-top: 40px;
 }
+
+
+/* КРОКИ */
 
 .steps {
     margin-top: 25px;
@@ -158,6 +200,9 @@ p {
     margin: 5px 0 0;
 }
 
+
+/* ВАША МІСІЯ */
+
 .people {
     margin: 50px 0 40px;
 
@@ -198,6 +243,9 @@ p {
     margin: 20px auto 0;
 }
 
+
+/* УМОВА */
+
 .condition {
     background: #f7faf9;
     border-radius: 18px;
@@ -207,6 +255,9 @@ p {
 .condition h2 {
     margin-top: 0;
 }
+
+
+/* ВАЖЛИВО */
 
 .important {
     margin-top: 30px;
@@ -218,6 +269,9 @@ p {
 
     font-size: 17px;
 }
+
+
+/* НИЖНІЙ РЯДОК */
 
 .bottom-line {
     text-align: center;
@@ -231,6 +285,9 @@ p {
 
     font-size: 14px;
 }
+
+
+/* ТЕЛЕФОН */
 
 @media (max-width: 700px) {
 
@@ -255,6 +312,19 @@ p {
 
     .hub-name strong {
         font-size: 17px;
+    }
+
+    .task-number {
+        margin-top: 20px;
+        padding: 10px 24px;
+    }
+
+    .task-number div {
+        font-size: 15px;
+    }
+
+    .task-number span {
+        font-size: 13px;
     }
 
     .content {
